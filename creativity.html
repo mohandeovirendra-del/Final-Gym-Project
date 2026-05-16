@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VVM'S GYM - Creativity Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="VVM'S GYM Logo" class="logo">
+
+        <h1>VVM'S GYM Creativity Page</h1>
+
+        <p>Try our interactive fitness tools.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">About Us</a>
+        <a href="membership.html">Membership</a>
+        <a class="active" href="creativity.html">Creativity</a>
+    </nav>
+
+    <main class="container">
+
+        <section>
+
+            <h2>Workout of the Day</h2>
+
+            <p id="workoutDisplay">
+                Click the button to get a workout.
+            </p>
+
+            <button id="workoutButton">
+                Generate Workout
+            </button>
+
+        </section>
+
+        <section>
+
+            <h2>Goal Progress Tracker</h2>
+
+            <p>
+                Click the button to increase your weekly goal progress.
+            </p>
+
+            <div class="progress-box">
+                <div id="progressBar">0%</div>
+            </div>
+
+            <button id="progressButton">
+                Add Progress
+            </button>
+
+        </section>
+
+        <section>
+
+            <h2>Weekly Gym Class Schedule</h2>
+
+            <p>
+                Click a day to see the gym event or class.
+            </p>
+
+            <div class="calendar">
+
+                <button class="dayButton" data-day="Monday">
+                    Monday
+                </button>
+
+                <button class="dayButton" data-day="Tuesday">
+                    Tuesday
+                </button>
+
+                <button class="dayButton" data-day="Wednesday">
+                    Wednesday
+                </button>
+
+                <button class="dayButton" data-day="Thursday">
+                    Thursday
+                </button>
+
+                <button class="dayButton" data-day="Friday">
+                    Friday
+                </button>
+
+                <button class="dayButton" data-day="Saturday">
+                    Saturday
+                </button>
+
+            </div>
+
+            <p id="eventDisplay">
+                Choose a day to see the class schedule.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Fitness Images</h2>
+
+            <img src="images/workout1.jpg"
+                 alt="Workout image one"
+                 class="main-image">
+
+            <img src="images/workout2.jpg"
+                 alt="Workout image two"
+                 class="main-image">
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VVM'S GYM</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
